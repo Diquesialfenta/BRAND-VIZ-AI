@@ -1,0 +1,7 @@
+{
+  "name": "BrandViz AI",
+  "description": "Visualize products in real-world marketing scenarios using Gemini 2.5 Flash Image. Edit images with text prompts or preset marketing mediums.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
